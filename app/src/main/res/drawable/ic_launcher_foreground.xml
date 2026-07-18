@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Sophisticated Speech Bubble Container -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 34,28 h 40 c 5.5,0 10,4.5 10,10 v 26 c 0,5.5 -4.5,10 -10,10 H 54 l -12,12 v -12 H 34 c -5.5,0 -10,-4.5 -10,-10 V 38 c 0,-5.5 4.5,-10 10,-10 z" />
+
+    <!-- AI Sparkle Star (Main) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M 54,36 l 3,5.5 l 5.5,3 l -5.5,3 l -3,5.5 l -3,-5.5 l -5.5,-3 l 5.5,-3 z" />
+
+    <!-- AI Sparkle Star (Secondary Accent) -->
+    <path
+        android:fillColor="#80DEEA"
+        android:pathData="M 66,46 l 1.5,2.5 l 2.5,1.5 l -2.5,1.5 l -1.5,2.5 l -1.5,-2.5 l -2.5,-1.5 l 2.5,-1.5 z" />
+</vector>
